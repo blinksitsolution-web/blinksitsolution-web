@@ -17,6 +17,12 @@ I help organisations demonstrate that their systems are secure and compliant. My
 - 🖥️ Background in IT infrastructure and system administration, including backup and recovery, monitoring, and networking
 - 🌍 Open to junior GRC, IT risk and compliance, IT audit, third-party risk, and cloud security compliance roles in Ghana, remotely, or through relocation
 
+## Cybersecurity training
+
+**Maxim Nyansa Foundation Cybersecurity Bootcamp — in progress (October–December 2026)**
+
+Training in TCP/IP and networking, security fundamentals, endpoint hardening, application and database security, IAM, cryptography, cloud security, authorised vulnerability assessment, AI in cybersecurity, and incident response.
+
 ## What I work on
 
 | Area | What I do |
