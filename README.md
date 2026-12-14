@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm James Ackah Blay 👋</h1>
-<h3 align="center">Cloud GRC &amp; IT Audit | AWS Certified Solutions Architect – Associate</h3>
+<h3 align="center">Cloud GRC &amp; IT Audit | IAM | SOC Analyst Training | AI Compliance &amp; Audit | AWS Certified Solutions Architect – Associate</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jamesackahblay/"><img src="https://img.shields.io/badge/LinkedIn-jamesackahblay-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
